@@ -12,6 +12,42 @@
   "language": "en",
   "items": [
     {
+      "id": "https://www.strangerfoods.org/recipes/apple-satay-pork",
+      "url": "https://www.strangerfoods.org/recipes/apple-satay-pork",
+      "title": "Apple satay pork",
+      "content_html": "<h1 style=\"text-align:center;font-family:sans-serif;\">Apple satay pork</h1>\n        <br>\n        <img src=\"https://www.strangerfoods.org/images/apple-satay-pork.webp\" style=\"text-align:center;\"/>\n        <br>\n        <p style=\"font-family:sans-serif;>I strongly believe fruits belong in savoury dishes when used correctly. We all know apples and pork go hand in hand, but there are so many more options that a heap of apple sauce with your pork belly roast. The apple in this dish asserts its authority early on, becoming a firm pillar of flavour in the development of the satay sauce. It elevates both the pork and the sauce by adding sweetness and sourness to the dish, which greatly benefits from both flavours.  </p>",
+      "image": "https://www.strangerfoods.org/images/apple-satay-pork.webp",
+      "date_published": "2026-11-14T00:00:00+00:00Z",
+      "language": "en"
+    },
+    {
+      "id": "https://www.strangerfoods.org/recipes/crispy-cajun-fish-fingers",
+      "url": "https://www.strangerfoods.org/recipes/crispy-cajun-fish-fingers",
+      "title": "Crispy cajun fish fingers",
+      "content_html": "<h1 style=\"text-align:center;font-family:sans-serif;\">Crispy cajun fish fingers</h1>\n        <br>\n        <img src=\"https://www.strangerfoods.org/images/crispy-cajun-fish-fingers.webp\" style=\"text-align:center;\"/>\n        <br>\n        <p style=\"font-family:sans-serif;>This combination of seasonings lifts the humble fish finger to a new level. Great flavour, and not too spicy for the young palate either.</p>",
+      "image": "https://www.strangerfoods.org/images/crispy-cajun-fish-fingers.webp",
+      "date_published": "2026-11-13T00:00:00+00:00Z",
+      "language": "en"
+    },
+    {
+      "id": "https://www.strangerfoods.org/recipes/chicken-keema-street-style",
+      "url": "https://www.strangerfoods.org/recipes/chicken-keema-street-style",
+      "title": "Chicken keema street-style",
+      "content_html": "<h1 style=\"text-align:center;font-family:sans-serif;\">Chicken keema street-style</h1>\n        <br>\n        <img src=\"https://www.strangerfoods.org/images/chicken-keema-street-style.webp\" style=\"text-align:center;\"/>\n        <br>\n        <p style=\"font-family:sans-serif;>Peppery and spicy minced/ground chicken loaded with ginger, green chillies and butter, with some street-food love thrown in for good measure. Keema, believed to have Persian origins, was introduced by the Mughals in the 16th century. The word keema comes from the Turkish word kiyma, meaning \u201cground meat\u201d. It has now evolved into local favourites like Mumbai's keema pav and Delhi's keema hari mirch. One popular preparation is street-style keema bhuna, where the minced/ground meat is fried with spices to enhance its flavours, mostly on a big flat pan (tawa), resulting in a thick aromatic dish best enjoyed with naan or rumali rotis. Whether one is in the Jama Masjid area in Old Delhi or Lajpat Nagar in South Delhi, keema sends its regards!</p>",
+      "image": "https://www.strangerfoods.org/images/chicken-keema-street-style.webp",
+      "date_published": "2026-11-07T00:00:00+00:00Z",
+      "language": "en"
+    },
+    {
+      "id": "https://www.strangerfoods.org/recipes/korean-chicken-and-rice",
+      "url": "https://www.strangerfoods.org/recipes/korean-chicken-and-rice",
+      "title": "Korean chicken & rice",
+      "content_html": "<h1 style=\"text-align:center;font-family:sans-serif;\">Korean chicken & rice</h1>\n        <br>\n        <img src=\"https://www.strangerfoods.org/images/korean-chicken-and-rice.webp\" style=\"text-align:center;\"/>\n        <br>\n        <p style=\"font-family:sans-serif;>I think we all need a few one-tray wonders in our back pocket for those tough days when cooking is the last thing you can muster up the energy for, but you know that a decent meal is the one thing your mind and body needs. I love using East Asian flavours to elevate simple cheap ingredients like chicken and rice. From heat to sweetness and acid to umami, they bring in all the flavour profiles to make simple food utterly scrumptious. </p>",
+      "image": "https://www.strangerfoods.org/images/korean-chicken-and-rice.webp",
+      "date_published": "2026-10-31T00:00:00+00:00Z",
+      "language": "en"
+    },
+    {
       "id": "https://www.strangerfoods.org/recipes/lemongrass-and-pineapple-beef-vermicelli-salad",
       "url": "https://www.strangerfoods.org/recipes/lemongrass-and-pineapple-beef-vermicelli-salad",
       "title": "Lemongrass and pineapple beef vermicelli salad",
@@ -27,42 +63,6 @@
       "content_html": "<h1 style=\"text-align:center;font-family:sans-serif;\">Pineapple fish sauce</h1>\n        <br>\n        <img src=\"https://www.strangerfoods.org/images/pineapple-fish-sauce.webp\" style=\"text-align:center;\"/>\n        <br>\n        <p style=\"font-family:sans-serif;></p>",
       "image": "https://www.strangerfoods.org/images/pineapple-fish-sauce.webp",
       "date_published": "2026-10-25T00:00:00+00:00Z",
-      "language": "en"
-    },
-    {
-      "id": "https://www.strangerfoods.org/recipes/steamed-cod-fillet-with-prawns",
-      "url": "https://www.strangerfoods.org/recipes/steamed-cod-fillet-with-prawns",
-      "title": "Steamed cod fillet with prawns",
-      "content_html": "<h1 style=\"text-align:center;font-family:sans-serif;\">Steamed cod fillet with prawns</h1>\n        <br>\n        <img src=\"https://www.strangerfoods.org/images/steamed-cod-fillet-with-prawns.webp\" style=\"text-align:center;\"/>\n        <br>\n        <p style=\"font-family:sans-serif;>Like many of the best dishes, this recipe came about by chance. I had leftover minced prawns (shrimp) in the fridge from making soup, so I threw them in with the fish I was steaming for lunch and this was the result. Tasty and quick, this is a real winner.</p>",
-      "image": "https://www.strangerfoods.org/images/steamed-cod-fillet-with-prawns.webp",
-      "date_published": "2026-10-18T00:00:00+00:00Z",
-      "language": "en"
-    },
-    {
-      "id": "https://www.strangerfoods.org/recipes/pork-and-purple-broccoli-udon",
-      "url": "https://www.strangerfoods.org/recipes/pork-and-purple-broccoli-udon",
-      "title": "Pork and purple broccoli udon",
-      "content_html": "<h1 style=\"text-align:center;font-family:sans-serif;\">Pork and purple broccoli udon</h1>\n        <br>\n        <img src=\"https://www.strangerfoods.org/images/pork-and-purple-broccoli-udon.webp\" style=\"text-align:center;\"/>\n        <br>\n        <p style=\"font-family:sans-serif;>I have a special love for rice and noodles, all the types you can think of, and one of my favourites is b\u00e1nh canh noodles. These are quite difficult to source in the UK, but fortunately udon, which is readily available, has a very similar taste and chewy texture; like b\u00e1nh canh, it is delicious and super-easy to cook with. This versatile recipe is very quick to put together, and takes full advantage of that amazing udon texture by making sure the sauce clings on to every strand!</p>",
-      "image": "https://www.strangerfoods.org/images/pork-and-purple-broccoli-udon.webp",
-      "date_published": "2026-10-17T00:00:00+00:00Z",
-      "language": "en"
-    },
-    {
-      "id": "https://www.strangerfoods.org/recipes/sticky-salmon-fillet-in-a-ginger-soy-glaze",
-      "url": "https://www.strangerfoods.org/recipes/sticky-salmon-fillet-in-a-ginger-soy-glaze",
-      "title": "Sticky salmon fillet in a ginger soy glaze",
-      "content_html": "<h1 style=\"text-align:center;font-family:sans-serif;\">Sticky salmon fillet in a ginger soy glaze</h1>\n        <br>\n        <img src=\"https://www.strangerfoods.org/images/sticky-salmon-fillet-in-a-ginger-soy-glaze.webp\" style=\"text-align:center;\"/>\n        <br>\n        <p style=\"font-family:sans-serif;>When it comes to food, I\u2019m a huge fan of anything with \u2018sticky\u2019 in the title and I wanted to create that wonderful quality here, but in a slightly more subtle way, so that it could be enjoyed with a delicately flavoured ingredient like fish. This recipe combines my love for sticky sauce with wonderful salmon; hopefully you enjoy the combination as much as I do.</p>",
-      "image": "https://www.strangerfoods.org/images/sticky-salmon-fillet-in-a-ginger-soy-glaze.webp",
-      "date_published": "2026-10-13T00:00:00+00:00Z",
-      "language": "en"
-    },
-    {
-      "id": "https://www.strangerfoods.org/recipes/jammy-sweet-pepper-and-chorizo-rice",
-      "url": "https://www.strangerfoods.org/recipes/jammy-sweet-pepper-and-chorizo-rice",
-      "title": "Jammy sweet pepper & chorizo rice",
-      "content_html": "<h1 style=\"text-align:center;font-family:sans-serif;\">Jammy sweet pepper & chorizo rice</h1>\n        <br>\n        <img src=\"https://www.strangerfoods.org/images/jammy-sweet-pepper-and-chorizo-rice.webp\" style=\"text-align:center;\"/>\n        <br>\n        <p style=\"font-family:sans-serif;>Low-and-slow cooking enhances the peppers in this spiced rice.</p>",
-      "image": "https://www.strangerfoods.org/images/jammy-sweet-pepper-and-chorizo-rice.webp",
-      "date_published": "2026-10-10T00:00:00+00:00Z",
       "language": "en"
     }
   ]
