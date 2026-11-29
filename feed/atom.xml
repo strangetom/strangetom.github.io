@@ -3,7 +3,7 @@
 <feed xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://strangerfoods.org/</id>
   <title>Stranger Foods</title>
-  <updated>2026-11-14T17:26:11.088272+00:00</updated>
+  <updated>2026-11-29T17:45:31.630145+00:00</updated>
   <author>
     <name>Tom Strange</name>
   </author>
@@ -12,69 +12,9 @@
   <icon>https://strangerfoods.org/img/logo.svg</icon>
   <subtitle>A catalogue of recipes Tom has made.</subtitle>
   <entry>
-    <id>https://www.strangerfoods.org/recipes/pineapple-fish-sauce</id>
-    <title>Pineapple fish sauce</title>
-    <updated>2026-11-14T17:26:11.114184+00:00</updated>
-    <content type="html">&lt;h1 style="text-align:center;font-family:sans-serif;"&gt;Pineapple fish sauce&lt;/h1&gt;
-        &lt;br&gt;
-        &lt;img src="https://www.strangerfoods.org/images/pineapple-fish-sauce.webp" style="text-align:center;"/&gt;
-        &lt;br&gt;
-        &lt;p style="font-family:sans-serif;&gt;&lt;/p&gt;</content>
-    <link href="https://www.strangerfoods.org/recipes/pineapple-fish-sauce"/>
-    <published>2026-10-25T00:00:00+00:00</published>
-    <media:group>
-      <media:thumbnail url="https://www.strangerfoods.org/images/pineapple-fish-sauce.webp" height="288" width="512" time="0"/>
-    </media:group>
-  </entry>
-  <entry>
-    <id>https://www.strangerfoods.org/recipes/lemongrass-and-pineapple-beef-vermicelli-salad</id>
-    <title>Lemongrass and pineapple beef vermicelli salad</title>
-    <updated>2026-11-14T17:26:11.113980+00:00</updated>
-    <content type="html">&lt;h1 style="text-align:center;font-family:sans-serif;"&gt;Lemongrass and pineapple beef vermicelli salad&lt;/h1&gt;
-        &lt;br&gt;
-        &lt;img src="https://www.strangerfoods.org/images/lemongrass-and-pineapple-beef-vermicelli-salad.webp" style="text-align:center;"/&gt;
-        &lt;br&gt;
-        &lt;p style="font-family:sans-serif;&gt;If there’s a dish that best shows off the intricacies of the flavours and textures of Vietnamese food, then this might be it. The contrasts are a delight: there’s hot meat and cold sauce, soft noodles and crunchy peanuts, and, of course, a spicy sauce laced with sweet, sour, salty and bitter notes. It’s a delight to the tastebuds!&lt;/p&gt;</content>
-    <link href="https://www.strangerfoods.org/recipes/lemongrass-and-pineapple-beef-vermicelli-salad"/>
-    <published>2026-10-25T00:00:00+00:00</published>
-    <media:group>
-      <media:thumbnail url="https://www.strangerfoods.org/images/lemongrass-and-pineapple-beef-vermicelli-salad.webp" height="288" width="512" time="0"/>
-    </media:group>
-  </entry>
-  <entry>
-    <id>https://www.strangerfoods.org/recipes/korean-chicken-and-rice</id>
-    <title>Korean chicken &amp; rice</title>
-    <updated>2026-11-14T17:26:11.113748+00:00</updated>
-    <content type="html">&lt;h1 style="text-align:center;font-family:sans-serif;"&gt;Korean chicken &amp; rice&lt;/h1&gt;
-        &lt;br&gt;
-        &lt;img src="https://www.strangerfoods.org/images/korean-chicken-and-rice.webp" style="text-align:center;"/&gt;
-        &lt;br&gt;
-        &lt;p style="font-family:sans-serif;&gt;I think we all need a few one-tray wonders in our back pocket for those tough days when cooking is the last thing you can muster up the energy for, but you know that a decent meal is the one thing your mind and body needs. I love using East Asian flavours to elevate simple cheap ingredients like chicken and rice. From heat to sweetness and acid to umami, they bring in all the flavour profiles to make simple food utterly scrumptious. &lt;/p&gt;</content>
-    <link href="https://www.strangerfoods.org/recipes/korean-chicken-and-rice"/>
-    <published>2026-10-31T00:00:00+00:00</published>
-    <media:group>
-      <media:thumbnail url="https://www.strangerfoods.org/images/korean-chicken-and-rice.webp" height="288" width="512" time="0"/>
-    </media:group>
-  </entry>
-  <entry>
-    <id>https://www.strangerfoods.org/recipes/chicken-keema-street-style</id>
-    <title>Chicken keema street-style</title>
-    <updated>2026-11-14T17:26:11.113528+00:00</updated>
-    <content type="html">&lt;h1 style="text-align:center;font-family:sans-serif;"&gt;Chicken keema street-style&lt;/h1&gt;
-        &lt;br&gt;
-        &lt;img src="https://www.strangerfoods.org/images/chicken-keema-street-style.webp" style="text-align:center;"/&gt;
-        &lt;br&gt;
-        &lt;p style="font-family:sans-serif;&gt;Peppery and spicy minced/ground chicken loaded with ginger, green chillies and butter, with some street-food love thrown in for good measure. Keema, believed to have Persian origins, was introduced by the Mughals in the 16th century. The word keema comes from the Turkish word kiyma, meaning “ground meat”. It has now evolved into local favourites like Mumbai's keema pav and Delhi's keema hari mirch. One popular preparation is street-style keema bhuna, where the minced/ground meat is fried with spices to enhance its flavours, mostly on a big flat pan (tawa), resulting in a thick aromatic dish best enjoyed with naan or rumali rotis. Whether one is in the Jama Masjid area in Old Delhi or Lajpat Nagar in South Delhi, keema sends its regards!&lt;/p&gt;</content>
-    <link href="https://www.strangerfoods.org/recipes/chicken-keema-street-style"/>
-    <published>2026-11-07T00:00:00+00:00</published>
-    <media:group>
-      <media:thumbnail url="https://www.strangerfoods.org/images/chicken-keema-street-style.webp" height="288" width="512" time="0"/>
-    </media:group>
-  </entry>
-  <entry>
     <id>https://www.strangerfoods.org/recipes/crispy-cajun-fish-fingers</id>
     <title>Crispy cajun fish fingers</title>
-    <updated>2026-11-14T17:26:11.113269+00:00</updated>
+    <updated>2026-11-29T17:45:31.656069+00:00</updated>
     <content type="html">&lt;h1 style="text-align:center;font-family:sans-serif;"&gt;Crispy cajun fish fingers&lt;/h1&gt;
         &lt;br&gt;
         &lt;img src="https://www.strangerfoods.org/images/crispy-cajun-fish-fingers.webp" style="text-align:center;"/&gt;
@@ -89,7 +29,7 @@
   <entry>
     <id>https://www.strangerfoods.org/recipes/apple-satay-pork</id>
     <title>Apple satay pork</title>
-    <updated>2026-11-14T17:26:11.104582+00:00</updated>
+    <updated>2026-11-29T17:45:31.655868+00:00</updated>
     <content type="html">&lt;h1 style="text-align:center;font-family:sans-serif;"&gt;Apple satay pork&lt;/h1&gt;
         &lt;br&gt;
         &lt;img src="https://www.strangerfoods.org/images/apple-satay-pork.webp" style="text-align:center;"/&gt;
@@ -99,6 +39,68 @@
     <published>2026-11-14T00:00:00+00:00</published>
     <media:group>
       <media:thumbnail url="https://www.strangerfoods.org/images/apple-satay-pork.webp" height="288" width="512" time="0"/>
+    </media:group>
+  </entry>
+  <entry>
+    <id>https://www.strangerfoods.org/recipes/sticky-korean-meatballs-and-miso-mash</id>
+    <title>Sticky Korean meatballs &amp; miso mash</title>
+    <updated>2026-11-29T17:45:31.655663+00:00</updated>
+    <content type="html">&lt;h1 style="text-align:center;font-family:sans-serif;"&gt;Sticky Korean meatballs &amp; miso mash&lt;/h1&gt;
+        &lt;br&gt;
+        &lt;img src="https://www.strangerfoods.org/images/sticky-korean-meatballs-and-miso-mash.webp" style="text-align:center;"/&gt;
+        &lt;br&gt;
+        &lt;p style="font-family:sans-serif;&gt;There's flavor packed into every crevice of this hearty dish, from the aromatic ingredients to make up the meatballs, to the umami punch of the miso in the mash, to the wack of flavor of the sticky glaze (which is the real star of the show), every mouthful is joyous. This is the pinnacle of indulgence and comfort, feel no guilt when you eat it, just enjoy it.&lt;/p&gt;</content>
+    <link href="https://www.strangerfoods.org/recipes/sticky-korean-meatballs-and-miso-mash"/>
+    <published>2026-11-21T00:00:00+00:00</published>
+    <media:group>
+      <media:thumbnail url="https://www.strangerfoods.org/images/sticky-korean-meatballs-and-miso-mash.webp" height="288" width="512" time="0"/>
+    </media:group>
+  </entry>
+  <entry>
+    <id>https://www.strangerfoods.org/recipes/stir-fried-asparagus-with-prawns-in-oyster-sauce-pad-nor-mai-farang-kuung</id>
+    <title>Stir-fried asparagus with prawns in oyster sauce (pad nor mai farang kuung)</title>
+    <updated>2026-11-29T17:45:31.655436+00:00</updated>
+    <content type="html">&lt;h1 style="text-align:center;font-family:sans-serif;"&gt;Stir-fried asparagus with prawns in oyster sauce (pad nor mai farang kuung)&lt;/h1&gt;
+        &lt;br&gt;
+        &lt;img src="https://www.strangerfoods.org/images/stir-fried-asparagus-with-prawns-in-oyster-sauce-pad-nor-mai-farang-kuung.webp" style="text-align:center;"/&gt;
+        &lt;br&gt;
+        &lt;p style="font-family:sans-serif;&gt;An easy, quick and balanced stir-fry, perfect for a midweek meal after a long day at work.&lt;/p&gt;</content>
+    <link href="https://www.strangerfoods.org/recipes/stir-fried-asparagus-with-prawns-in-oyster-sauce-pad-nor-mai-farang-kuung"/>
+    <published>2026-11-22T00:00:00+00:00</published>
+    <media:group>
+      <media:thumbnail url="https://www.strangerfoods.org/images/stir-fried-asparagus-with-prawns-in-oyster-sauce-pad-nor-mai-farang-kuung.webp" height="288" width="512" time="0"/>
+    </media:group>
+  </entry>
+  <entry>
+    <id>https://www.strangerfoods.org/recipes/roasted-celeriac-and-chickpea-curry</id>
+    <title>Roasted celeriac &amp; chickpea curry</title>
+    <updated>2026-11-29T17:45:31.655128+00:00</updated>
+    <content type="html">&lt;h1 style="text-align:center;font-family:sans-serif;"&gt;Roasted celeriac &amp; chickpea curry&lt;/h1&gt;
+        &lt;br&gt;
+        &lt;img src="https://www.strangerfoods.org/images/roasted-celeriac-and-chickpea-curry.webp" style="text-align:center;"/&gt;
+        &lt;br&gt;
+        &lt;p style="font-family:sans-serif;&gt;Celeriac doesn't get used in curries and after making this I really don't know why. Roasting celeriac, like many root vegetables, brings out a lovely sweetness which seems to marry up perfectly with the slight heat from this curry. The earthiness of celeriac makes for a lovely rustic dish and I love taking the celeriac a tiny bit
+
+further and creating some char when it's in the oven to accentuate that rusticity. The texture isn't dissimilar to a potato curry, but the flavour celeriac brings seems more powerful and a lot more interesting.&lt;/p&gt;</content>
+    <link href="https://www.strangerfoods.org/recipes/roasted-celeriac-and-chickpea-curry"/>
+    <published>2026-11-28T00:00:00+00:00</published>
+    <media:group>
+      <media:thumbnail url="https://www.strangerfoods.org/images/roasted-celeriac-and-chickpea-curry.webp" height="288" width="512" time="0"/>
+    </media:group>
+  </entry>
+  <entry>
+    <id>https://www.strangerfoods.org/recipes/harissa-soba-noodle-salad-with-broccoli-sesame-nigella-seeds</id>
+    <title>Harissa &amp; soba noodle salad with broccoli, sesame &amp; nigella seeds</title>
+    <updated>2026-11-29T17:45:31.642599+00:00</updated>
+    <content type="html">&lt;h1 style="text-align:center;font-family:sans-serif;"&gt;Harissa &amp; soba noodle salad with broccoli, sesame &amp; nigella seeds&lt;/h1&gt;
+        &lt;br&gt;
+        &lt;img src="https://www.strangerfoods.org/images/harissa-soba-noodle-salad-with-broccoli-sesame-nigella-seeds.webp" style="text-align:center;"/&gt;
+        &lt;br&gt;
+        &lt;p style="font-family:sans-serif;&gt;The first time I tried Nigella Lawson’s soba noodle salad, I fell head over heels in love. Although this version bears little similarity to the original, it remains a polite and respectful nod to the ever-inspiring Ms Lawson and her wonderful soba noodle salad, with the addition of a few Sabrina staples.&lt;/p&gt;</content>
+    <link href="https://www.strangerfoods.org/recipes/harissa-soba-noodle-salad-with-broccoli-sesame-nigella-seeds"/>
+    <published>2026-11-29T00:00:00+00:00</published>
+    <media:group>
+      <media:thumbnail url="https://www.strangerfoods.org/images/harissa-soba-noodle-salad-with-broccoli-sesame-nigella-seeds.webp" height="288" width="512" time="0"/>
     </media:group>
   </entry>
 </feed>
