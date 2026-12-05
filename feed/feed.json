@@ -12,6 +12,24 @@
   "language": "en",
   "items": [
     {
+      "id": "https://www.strangerfoods.org/recipes/kadahi-chicken",
+      "url": "https://www.strangerfoods.org/recipes/kadahi-chicken",
+      "title": "Kadahi chicken",
+      "content_html": "<h1 style=\"text-align:center;font-family:sans-serif;\">Kadahi chicken</h1>\n        <br>\n        <img src=\"https://www.strangerfoods.org/images/kadahi-chicken.webp\" style=\"text-align:center;\"/>\n        <br>\n        <p style=\"font-family:sans-serif;>I love that a curry can be so fresh, healthy and exciting, and my chicken kadahi is proof that you don\u2019t need more than five spices to make a curry really spectacular. the cumin seeds provide a wonderful, nutty spice base and the simple flavours of the garlic, ginger, garam masala and turmeric work together to provide everything else. the lemon juice freshens the curry and brings out the flavours of the spices even more.</p>",
+      "image": "https://www.strangerfoods.org/images/kadahi-chicken.webp",
+      "date_published": "2026-12-05T00:00:00+00:00Z",
+      "language": "en"
+    },
+    {
+      "id": "https://www.strangerfoods.org/recipes/ginger-cherry-oaties",
+      "url": "https://www.strangerfoods.org/recipes/ginger-cherry-oaties",
+      "title": "Ginger cherry oaties",
+      "content_html": "<h1 style=\"text-align:center;font-family:sans-serif;\">Ginger cherry oaties</h1>\n        <br>\n        <img src=\"https://www.strangerfoods.org/images/ginger-cherry-oaties.webp\" style=\"text-align:center;\"/>\n        <br>\n        <p style=\"font-family:sans-serif;>Spicy ginger molasses cookies are one of my holiday must-haves and these bars incorporate all of those warm and delicious flavors. These bars add a bit of oatmeal and dried cherries for texture and a sweet-tart pop of flavor. I love them as is, but you can also add a handful of chocolate chips (85 g) or make them super gingery by adding a bit of chopped crystallized ginger (35 g) to the mix.</p>",
+      "image": "https://www.strangerfoods.org/images/ginger-cherry-oaties.webp",
+      "date_published": "2026-12-04T00:00:00+00:00Z",
+      "language": "en"
+    },
+    {
       "id": "https://www.strangerfoods.org/recipes/harissa-soba-noodle-salad-with-broccoli-sesame-nigella-seeds",
       "url": "https://www.strangerfoods.org/recipes/harissa-soba-noodle-salad-with-broccoli-sesame-nigella-seeds",
       "title": "Harissa & soba noodle salad with broccoli, sesame & nigella seeds",
@@ -45,24 +63,6 @@
       "content_html": "<h1 style=\"text-align:center;font-family:sans-serif;\">Sticky Korean meatballs & miso mash</h1>\n        <br>\n        <img src=\"https://www.strangerfoods.org/images/sticky-korean-meatballs-and-miso-mash.webp\" style=\"text-align:center;\"/>\n        <br>\n        <p style=\"font-family:sans-serif;>There's flavor packed into every crevice of this hearty dish, from the aromatic ingredients to make up the meatballs, to the umami punch of the miso in the mash, to the wack of flavor of the sticky glaze (which is the real star of the show), every mouthful is joyous. This is the pinnacle of indulgence and comfort, feel no guilt when you eat it, just enjoy it.</p>",
       "image": "https://www.strangerfoods.org/images/sticky-korean-meatballs-and-miso-mash.webp",
       "date_published": "2026-11-21T00:00:00+00:00Z",
-      "language": "en"
-    },
-    {
-      "id": "https://www.strangerfoods.org/recipes/apple-satay-pork",
-      "url": "https://www.strangerfoods.org/recipes/apple-satay-pork",
-      "title": "Apple satay pork",
-      "content_html": "<h1 style=\"text-align:center;font-family:sans-serif;\">Apple satay pork</h1>\n        <br>\n        <img src=\"https://www.strangerfoods.org/images/apple-satay-pork.webp\" style=\"text-align:center;\"/>\n        <br>\n        <p style=\"font-family:sans-serif;>I strongly believe fruits belong in savoury dishes when used correctly. We all know apples and pork go hand in hand, but there are so many more options that a heap of apple sauce with your pork belly roast. The apple in this dish asserts its authority early on, becoming a firm pillar of flavour in the development of the satay sauce. It elevates both the pork and the sauce by adding sweetness and sourness to the dish, which greatly benefits from both flavours.  </p>",
-      "image": "https://www.strangerfoods.org/images/apple-satay-pork.webp",
-      "date_published": "2026-11-14T00:00:00+00:00Z",
-      "language": "en"
-    },
-    {
-      "id": "https://www.strangerfoods.org/recipes/crispy-cajun-fish-fingers",
-      "url": "https://www.strangerfoods.org/recipes/crispy-cajun-fish-fingers",
-      "title": "Crispy cajun fish fingers",
-      "content_html": "<h1 style=\"text-align:center;font-family:sans-serif;\">Crispy cajun fish fingers</h1>\n        <br>\n        <img src=\"https://www.strangerfoods.org/images/crispy-cajun-fish-fingers.webp\" style=\"text-align:center;\"/>\n        <br>\n        <p style=\"font-family:sans-serif;>This combination of seasonings lifts the humble fish finger to a new level. Great flavour, and not too spicy for the young palate either.</p>",
-      "image": "https://www.strangerfoods.org/images/crispy-cajun-fish-fingers.webp",
-      "date_published": "2026-11-13T00:00:00+00:00Z",
       "language": "en"
     }
   ]

@@ -3,7 +3,7 @@
 <feed xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://strangerfoods.org/</id>
   <title>Stranger Foods</title>
-  <updated>2026-11-29T17:45:31.630145+00:00</updated>
+  <updated>2026-12-05T18:02:54.248154+00:00</updated>
   <author>
     <name>Tom Strange</name>
   </author>
@@ -12,39 +12,9 @@
   <icon>https://strangerfoods.org/img/logo.svg</icon>
   <subtitle>A catalogue of recipes Tom has made.</subtitle>
   <entry>
-    <id>https://www.strangerfoods.org/recipes/crispy-cajun-fish-fingers</id>
-    <title>Crispy cajun fish fingers</title>
-    <updated>2026-11-29T17:45:31.656069+00:00</updated>
-    <content type="html">&lt;h1 style="text-align:center;font-family:sans-serif;"&gt;Crispy cajun fish fingers&lt;/h1&gt;
-        &lt;br&gt;
-        &lt;img src="https://www.strangerfoods.org/images/crispy-cajun-fish-fingers.webp" style="text-align:center;"/&gt;
-        &lt;br&gt;
-        &lt;p style="font-family:sans-serif;&gt;This combination of seasonings lifts the humble fish finger to a new level. Great flavour, and not too spicy for the young palate either.&lt;/p&gt;</content>
-    <link href="https://www.strangerfoods.org/recipes/crispy-cajun-fish-fingers"/>
-    <published>2026-11-13T00:00:00+00:00</published>
-    <media:group>
-      <media:thumbnail url="https://www.strangerfoods.org/images/crispy-cajun-fish-fingers.webp" height="288" width="512" time="0"/>
-    </media:group>
-  </entry>
-  <entry>
-    <id>https://www.strangerfoods.org/recipes/apple-satay-pork</id>
-    <title>Apple satay pork</title>
-    <updated>2026-11-29T17:45:31.655868+00:00</updated>
-    <content type="html">&lt;h1 style="text-align:center;font-family:sans-serif;"&gt;Apple satay pork&lt;/h1&gt;
-        &lt;br&gt;
-        &lt;img src="https://www.strangerfoods.org/images/apple-satay-pork.webp" style="text-align:center;"/&gt;
-        &lt;br&gt;
-        &lt;p style="font-family:sans-serif;&gt;I strongly believe fruits belong in savoury dishes when used correctly. We all know apples and pork go hand in hand, but there are so many more options that a heap of apple sauce with your pork belly roast. The apple in this dish asserts its authority early on, becoming a firm pillar of flavour in the development of the satay sauce. It elevates both the pork and the sauce by adding sweetness and sourness to the dish, which greatly benefits from both flavours.  &lt;/p&gt;</content>
-    <link href="https://www.strangerfoods.org/recipes/apple-satay-pork"/>
-    <published>2026-11-14T00:00:00+00:00</published>
-    <media:group>
-      <media:thumbnail url="https://www.strangerfoods.org/images/apple-satay-pork.webp" height="288" width="512" time="0"/>
-    </media:group>
-  </entry>
-  <entry>
     <id>https://www.strangerfoods.org/recipes/sticky-korean-meatballs-and-miso-mash</id>
     <title>Sticky Korean meatballs &amp; miso mash</title>
-    <updated>2026-11-29T17:45:31.655663+00:00</updated>
+    <updated>2026-12-05T18:02:54.260690+00:00</updated>
     <content type="html">&lt;h1 style="text-align:center;font-family:sans-serif;"&gt;Sticky Korean meatballs &amp; miso mash&lt;/h1&gt;
         &lt;br&gt;
         &lt;img src="https://www.strangerfoods.org/images/sticky-korean-meatballs-and-miso-mash.webp" style="text-align:center;"/&gt;
@@ -59,7 +29,7 @@
   <entry>
     <id>https://www.strangerfoods.org/recipes/stir-fried-asparagus-with-prawns-in-oyster-sauce-pad-nor-mai-farang-kuung</id>
     <title>Stir-fried asparagus with prawns in oyster sauce (pad nor mai farang kuung)</title>
-    <updated>2026-11-29T17:45:31.655436+00:00</updated>
+    <updated>2026-12-05T18:02:54.260502+00:00</updated>
     <content type="html">&lt;h1 style="text-align:center;font-family:sans-serif;"&gt;Stir-fried asparagus with prawns in oyster sauce (pad nor mai farang kuung)&lt;/h1&gt;
         &lt;br&gt;
         &lt;img src="https://www.strangerfoods.org/images/stir-fried-asparagus-with-prawns-in-oyster-sauce-pad-nor-mai-farang-kuung.webp" style="text-align:center;"/&gt;
@@ -74,7 +44,7 @@
   <entry>
     <id>https://www.strangerfoods.org/recipes/roasted-celeriac-and-chickpea-curry</id>
     <title>Roasted celeriac &amp; chickpea curry</title>
-    <updated>2026-11-29T17:45:31.655128+00:00</updated>
+    <updated>2026-12-05T18:02:54.260311+00:00</updated>
     <content type="html">&lt;h1 style="text-align:center;font-family:sans-serif;"&gt;Roasted celeriac &amp; chickpea curry&lt;/h1&gt;
         &lt;br&gt;
         &lt;img src="https://www.strangerfoods.org/images/roasted-celeriac-and-chickpea-curry.webp" style="text-align:center;"/&gt;
@@ -91,7 +61,7 @@ further and creating some char when it's in the oven to accentuate that rusticit
   <entry>
     <id>https://www.strangerfoods.org/recipes/harissa-soba-noodle-salad-with-broccoli-sesame-nigella-seeds</id>
     <title>Harissa &amp; soba noodle salad with broccoli, sesame &amp; nigella seeds</title>
-    <updated>2026-11-29T17:45:31.642599+00:00</updated>
+    <updated>2026-12-05T18:02:54.260098+00:00</updated>
     <content type="html">&lt;h1 style="text-align:center;font-family:sans-serif;"&gt;Harissa &amp; soba noodle salad with broccoli, sesame &amp; nigella seeds&lt;/h1&gt;
         &lt;br&gt;
         &lt;img src="https://www.strangerfoods.org/images/harissa-soba-noodle-salad-with-broccoli-sesame-nigella-seeds.webp" style="text-align:center;"/&gt;
@@ -101,6 +71,36 @@ further and creating some char when it's in the oven to accentuate that rusticit
     <published>2026-11-29T00:00:00+00:00</published>
     <media:group>
       <media:thumbnail url="https://www.strangerfoods.org/images/harissa-soba-noodle-salad-with-broccoli-sesame-nigella-seeds.webp" height="288" width="512" time="0"/>
+    </media:group>
+  </entry>
+  <entry>
+    <id>https://www.strangerfoods.org/recipes/ginger-cherry-oaties</id>
+    <title>Ginger cherry oaties</title>
+    <updated>2026-12-05T18:02:54.259867+00:00</updated>
+    <content type="html">&lt;h1 style="text-align:center;font-family:sans-serif;"&gt;Ginger cherry oaties&lt;/h1&gt;
+        &lt;br&gt;
+        &lt;img src="https://www.strangerfoods.org/images/ginger-cherry-oaties.webp" style="text-align:center;"/&gt;
+        &lt;br&gt;
+        &lt;p style="font-family:sans-serif;&gt;Spicy ginger molasses cookies are one of my holiday must-haves and these bars incorporate all of those warm and delicious flavors. These bars add a bit of oatmeal and dried cherries for texture and a sweet-tart pop of flavor. I love them as is, but you can also add a handful of chocolate chips (85 g) or make them super gingery by adding a bit of chopped crystallized ginger (35 g) to the mix.&lt;/p&gt;</content>
+    <link href="https://www.strangerfoods.org/recipes/ginger-cherry-oaties"/>
+    <published>2026-12-04T00:00:00+00:00</published>
+    <media:group>
+      <media:thumbnail url="https://www.strangerfoods.org/images/ginger-cherry-oaties.webp" height="288" width="512" time="0"/>
+    </media:group>
+  </entry>
+  <entry>
+    <id>https://www.strangerfoods.org/recipes/kadahi-chicken</id>
+    <title>Kadahi chicken</title>
+    <updated>2026-12-05T18:02:54.252168+00:00</updated>
+    <content type="html">&lt;h1 style="text-align:center;font-family:sans-serif;"&gt;Kadahi chicken&lt;/h1&gt;
+        &lt;br&gt;
+        &lt;img src="https://www.strangerfoods.org/images/kadahi-chicken.webp" style="text-align:center;"/&gt;
+        &lt;br&gt;
+        &lt;p style="font-family:sans-serif;&gt;I love that a curry can be so fresh, healthy and exciting, and my chicken kadahi is proof that you don’t need more than five spices to make a curry really spectacular. the cumin seeds provide a wonderful, nutty spice base and the simple flavours of the garlic, ginger, garam masala and turmeric work together to provide everything else. the lemon juice freshens the curry and brings out the flavours of the spices even more.&lt;/p&gt;</content>
+    <link href="https://www.strangerfoods.org/recipes/kadahi-chicken"/>
+    <published>2026-12-05T00:00:00+00:00</published>
+    <media:group>
+      <media:thumbnail url="https://www.strangerfoods.org/images/kadahi-chicken.webp" height="288" width="512" time="0"/>
     </media:group>
   </entry>
 </feed>
